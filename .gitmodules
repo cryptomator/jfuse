@@ -1,5 +1,5 @@
-[submodule "libfuse2"]
-	path = libfuse2
+[submodule "macfuse2"]
+	path = macfuse2
 	url = https://github.com/macfuse/library.git
 	branch = support/libfuse-2.9
 

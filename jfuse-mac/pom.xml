@@ -94,7 +94,7 @@
 									<goal>sources</goal>
 								</goals>
 								<configuration>
-									<headerFile>${project.parent.basedir}/libfuse2/include/fuse.h</headerFile>
+									<headerFile>${project.parent.basedir}/macfuse2/include/fuse.h</headerFile>
 									<targetPackage>org.cryptomator.jfuse.mac.extr.fuse</targetPackage>
 									<headerClassName>fuse_h</headerClassName>
 									<cPreprocessorMacros>
