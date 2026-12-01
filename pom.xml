@@ -41,7 +41,7 @@
 		<jextract.path>${user.home}/.sdkman/candidates/jextract/current/bin/jextract</jextract.path>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<!-- TODO: for reproducible builds, can be removed with Maven 4 -->
-		<project.build.outputTimestamp>2026-11-12T08:16:32Z</project.build.outputTimestamp>
+		<project.build.outputTimestamp>2026-12-01T13:05:11Z</project.build.outputTimestamp>
 
 		<jb-annotations.version>26.1.0</jb-annotations.version>
 
