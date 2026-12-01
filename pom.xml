@@ -6,15 +6,15 @@
 	<groupId>org.cryptomator</groupId>
 	<artifactId>jfuse-parent</artifactId>
 	<packaging>pom</packaging>
-	<version>0.8.0</version>
+	<version>0.8.1</version>
 	<name>jFUSE</name>
 	<description>Java bindings for FUSE using foreign functions &amp; memory API</description>
 	<url>https://github.com/cryptomator/jfuse</url>
 
 	<licenses>
 		<license>
-			<name>GNU Lesser General Public License (LGPLV3+)</name>
-			<url>http://www.gnu.org/licenses/lgpl-3.0.html</url>
+			<name>LGPL-3.0-or-later</name>
+			<url>https://www.gnu.org/licenses/lgpl-3.0.html</url>
 			<distribution>repo</distribution>
 		</license>
 	</licenses>
@@ -41,13 +41,13 @@
 		<jextract.path>${user.home}/.sdkman/candidates/jextract/current/bin/jextract</jextract.path>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<!-- TODO: for reproducible builds, can be removed with Maven 4 -->
-		<project.build.outputTimestamp>2026-01-27T15:59:19Z</project.build.outputTimestamp>
+		<project.build.outputTimestamp>2026-12-01T13:01:40Z</project.build.outputTimestamp>
 
 		<jb-annotations.version>26.1.0</jb-annotations.version>
 
 		<!-- test dependencies -->
 		<junit.version>6.1.3</junit.version>
-		<mockito.version>5.24.0</mockito.version>
+		<mockito.version>5.25.0</mockito.version>
 
 		<!-- build-time dependencies -->
 		<license-generator.version>2.7.0</license-generator.version>
