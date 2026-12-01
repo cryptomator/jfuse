@@ -12,7 +12,7 @@ Changes to prior versions can be found on the [GitHub release page](https://gith
 No changes yet.
 
 
-## [0.8.1](https://github.com/cryptomator/jfuse/releases/0.8.1) - 2026-11-30
+## [0.8.1](https://github.com/cryptomator/jfuse/releases/0.8.1) - 2026-12-01
 ### Fixed
 * macOS: creation dates could not be set, because the Darwin xtimes setters (`setcrtime`, `setchgtime`, `setbkuptime`) were not bound ([#182](https://github.com/cryptomator/jfuse/issues/182), [#183](https://github.com/cryptomator/jfuse/pull/183))
 
