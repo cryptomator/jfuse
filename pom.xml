@@ -61,14 +61,14 @@
 		<mvn-compiler.version>3.14.1</mvn-compiler.version>
 		<mvn-dependency.version>3.11.0</mvn-dependency.version>
 		<mvn-deploy.version>3.2.0</mvn-deploy.version>
-		<mvn-enforcer.version>3.7.0</mvn-enforcer.version>
-		<mvn-failsafe.version>3.6.1</mvn-failsafe.version>
+		<mvn-enforcer.version>3.8.0</mvn-enforcer.version>
+		<mvn-failsafe.version>3.7.0</mvn-failsafe.version>
 		<mvn-javadoc.version>3.12.0</mvn-javadoc.version>
 		<mvn-jar.version>3.5.1</mvn-jar.version>
 		<mvn-gpg.version>3.2.8</mvn-gpg.version>
 		<mvn-resources.version>3.3.1</mvn-resources.version>
-		<mvn-source.version>3.4.0</mvn-source.version>
-		<mvn-surefire.version>3.6.1</mvn-surefire.version>
+		<mvn-source.version>3.5.0</mvn-source.version>
+		<mvn-surefire.version>3.7.0</mvn-surefire.version>
 
 		<!-- Property used by surefire to determine jacoco engine -->
 		<surefire.jacoco.args></surefire.jacoco.args>
